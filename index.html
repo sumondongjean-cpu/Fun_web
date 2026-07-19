@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Open When...</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>💌 Open When...</h1>
+
+        <p class="subtitle">
+            Hi, johndo! HAHAHA ❤️<br>
+            Whenever you're feeling something,
+            choose the letter that matches your mood.
+        </p>
+
+        <div class="letters">
+
+            <button onclick="openLetter('happy')">
+                😊 Open when you're happy
+            </button>
+
+            <button onclick="openLetter('sad')">
+                😢 Open when you're sad
+            </button>
+
+            <button onclick="openLetter('stressed')">
+                😔 Open when you're stressed
+            </button>
+
+            <button onclick="openLetter('motivation')">
+                💪 Open when you need motivation
+            </button>
+
+            <button onclick="openLetter('dinosaur')">
+                💕 Open when you're dinosaur
+            </button>
+
+            <button onclick="openLetter('anytime')">
+                🌸 Open anytime
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- Letter Popup -->
+    <div id="popup" class="popup">
+
+        <div class="popup-content">
+
+            <span class="close" onclick="closeLetter()">&times;</span>
+
+            <h2 id="letterTitle"></h2>
+
+            <p id="letterText"></p>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
